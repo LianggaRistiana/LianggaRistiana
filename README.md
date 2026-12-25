@@ -1,5 +1,4 @@
-![tumblr_owi25v6uAo1r4gsiio1_1280_gif (1000×300)](https://github.com/user-attachments/assets/ae81d42d-7f2b-4b53-ad72-cd2425be674a)
-
+<img width="2048" height="768" alt="desk-animated" src="https://github.com/user-attachments/assets/1b960f96-7d21-4cba-b1ec-371ad352973d" />
 
 
 <div align="center">
